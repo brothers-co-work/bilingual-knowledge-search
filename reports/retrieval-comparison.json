@@ -1,0 +1,2868 @@
+{
+  "run_id": "847fcf56-7ab4-4bf9-a69b-425f07d98e3c",
+  "dataset": "queries.v1.jsonl",
+  "rrf_k": 60,
+  "candidates": 50,
+  "tuning": {
+    "vector": {
+      "chosen_min_similarity": 0.77,
+      "grid": [
+        {
+          "min_similarity": null,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.7,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.71,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.72,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.73,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.74,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.75,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.76,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.77,
+          "objective": 0.96
+        },
+        {
+          "min_similarity": 0.78,
+          "objective": 0.96
+        },
+        {
+          "min_similarity": 0.79,
+          "objective": 0.8867
+        },
+        {
+          "min_similarity": 0.8,
+          "objective": 0.8067
+        },
+        {
+          "min_similarity": 0.81,
+          "objective": 0.7333
+        },
+        {
+          "min_similarity": 0.82,
+          "objective": 0.6533
+        },
+        {
+          "min_similarity": 0.83,
+          "objective": 0.56
+        },
+        {
+          "min_similarity": 0.84,
+          "objective": 0.46
+        },
+        {
+          "min_similarity": 0.85,
+          "objective": 0.3
+        },
+        {
+          "min_similarity": 0.86,
+          "objective": 0.3
+        },
+        {
+          "min_similarity": 0.87,
+          "objective": 0.28
+        },
+        {
+          "min_similarity": 0.88,
+          "objective": 0.18
+        },
+        {
+          "min_similarity": 0.89,
+          "objective": 0.16
+        },
+        {
+          "min_similarity": 0.9,
+          "objective": 0.08
+        }
+      ]
+    },
+    "hybrid": {
+      "chosen_min_similarity": 0.77,
+      "grid": [
+        {
+          "min_similarity": null,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.7,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.71,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.72,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.73,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.74,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.75,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.76,
+          "objective": 0.92
+        },
+        {
+          "min_similarity": 0.77,
+          "objective": 0.96
+        },
+        {
+          "min_similarity": 0.78,
+          "objective": 0.96
+        },
+        {
+          "min_similarity": 0.79,
+          "objective": 0.96
+        },
+        {
+          "min_similarity": 0.8,
+          "objective": 0.94
+        },
+        {
+          "min_similarity": 0.81,
+          "objective": 0.9
+        },
+        {
+          "min_similarity": 0.82,
+          "objective": 0.9
+        },
+        {
+          "min_similarity": 0.83,
+          "objective": 0.86
+        },
+        {
+          "min_similarity": 0.84,
+          "objective": 0.86
+        },
+        {
+          "min_similarity": 0.85,
+          "objective": 0.78
+        },
+        {
+          "min_similarity": 0.86,
+          "objective": 0.78
+        },
+        {
+          "min_similarity": 0.87,
+          "objective": 0.78
+        },
+        {
+          "min_similarity": 0.88,
+          "objective": 0.78
+        },
+        {
+          "min_similarity": 0.89,
+          "objective": 0.78
+        },
+        {
+          "min_similarity": 0.9,
+          "objective": 0.78
+        }
+      ]
+    }
+  },
+  "strategies": {
+    "lexical": {
+      "strategy": "lexical_pg_fts_v1",
+      "model_id": null,
+      "min_similarity": null,
+      "overall": {
+        "n": 50,
+        "recall_at_5": 0.7611,
+        "mrr_at_10": 0.7444,
+        "ndcg_at_10": 0.744,
+        "abstain_accuracy": 1.0
+      },
+      "by_split": {
+        "holdout": {
+          "n": 25,
+          "recall_at_5": 0.7614,
+          "mrr_at_10": 0.75,
+          "ndcg_at_10": 0.7483,
+          "abstain_accuracy": 1.0
+        },
+        "tune": {
+          "n": 25,
+          "recall_at_5": 0.7609,
+          "mrr_at_10": 0.7391,
+          "ndcg_at_10": 0.7399,
+          "abstain_accuracy": 1.0
+        }
+      },
+      "by_category": {
+        "abstain": {
+          "n": 5,
+          "abstain_accuracy": 1.0
+        },
+        "cross_lingual": {
+          "n": 10,
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        "multi_doc": {
+          "n": 10,
+          "recall_at_5": 0.925,
+          "mrr_at_10": 0.95,
+          "ndcg_at_10": 0.9219
+        },
+        "single_fact": {
+          "n": 15,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        "temporal": {
+          "n": 10,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.9,
+          "ndcg_at_10": 0.9262
+        }
+      },
+      "cross_workspace_leaks": 0,
+      "latency_ms": {
+        "p50": 0.3,
+        "p95": 0.43
+      },
+      "queries": [
+        {
+          "id": "s01",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/garden-log-tomatoes.md"
+          ],
+          "latency_ms": 0.63,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s02",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/김치찌개-레시피.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "latency_ms": 0.43,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s03",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 0.33,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s04",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/meditation-journal-template.md"
+          ],
+          "latency_ms": 0.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s05",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 0.26,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s06",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/reading-notes-deep-focus.md"
+          ],
+          "latency_ms": 0.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s07",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 0.24,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s08",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/러닝-루틴.md"
+          ],
+          "latency_ms": 0.35,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s09",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 0.27,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s10",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 0.27,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s11",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "latency_ms": 0.34,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s12",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 0.36,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s13",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 0.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s14",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 0.32,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s15",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 0.33,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m01",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "latency_ms": 0.31,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m02",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 0.31,
+          "leaked_sources": [],
+          "recall_at_5": 0.75,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 0.8318724637288826
+        },
+        {
+          "id": "m03",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 0.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m04",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/meditation-journal-template.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/home-network-notes.md"
+          ],
+          "latency_ms": 0.31,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m05",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 0.28,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m06",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 0.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m07",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md"
+          ],
+          "latency_ms": 0.33,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m08",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 0.3,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m09",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "latency_ms": 0.37,
+          "leaked_sources": [],
+          "recall_at_5": 0.5,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.38685280723454163
+        },
+        {
+          "id": "m10",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/python-learning-notes.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/home-network-notes.md"
+          ],
+          "latency_ms": 0.36,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t01",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 0.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t02",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 0.3,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t03",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 0.3,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t04",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 0.4,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t05",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 0.41,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "t06",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 0.28,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t07",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 0.32,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t08",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 0.27,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t09",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "latency_ms": 0.36,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t10",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 0.3,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "c01",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.26,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c02",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "latency_ms": 0.27,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c03",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 0.28,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c04",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.24,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c05",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/데이터-보존-정책.md"
+          ],
+          "latency_ms": 0.43,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c06",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 0.33,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c07",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.26,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c08",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.25,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c09",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/meditation-journal-template.md"
+          ],
+          "latency_ms": 0.3,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c10",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.24,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "a01",
+          "category": "abstain",
+          "split": "tune",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.3,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a02",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.25,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a03",
+          "category": "abstain",
+          "split": "tune",
+          "status": "forbidden",
+          "ranked": [],
+          "latency_ms": 0.04,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a04",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "forbidden",
+          "ranked": [],
+          "latency_ms": 0.04,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a05",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 0.25,
+          "leaked_sources": [],
+          "abstain_correct": true
+        }
+      ]
+    },
+    "vector": {
+      "strategy": "vector_cosine_v1",
+      "model_id": "intfloat/multilingual-e5-base",
+      "min_similarity": 0.77,
+      "overall": {
+        "n": 50,
+        "recall_at_5": 0.95,
+        "mrr_at_10": 0.8822,
+        "ndcg_at_10": 0.9032,
+        "abstain_accuracy": 0.6
+      },
+      "by_split": {
+        "holdout": {
+          "n": 25,
+          "recall_at_5": 0.9432,
+          "mrr_at_10": 0.8273,
+          "ndcg_at_10": 0.865,
+          "abstain_accuracy": 0.3333
+        },
+        "tune": {
+          "n": 25,
+          "recall_at_5": 0.9565,
+          "mrr_at_10": 0.9348,
+          "ndcg_at_10": 0.9397,
+          "abstain_accuracy": 1.0
+        }
+      },
+      "by_category": {
+        "abstain": {
+          "n": 5,
+          "abstain_accuracy": 0.6
+        },
+        "cross_lingual": {
+          "n": 10,
+          "recall_at_5": 0.8,
+          "mrr_at_10": 0.67,
+          "ndcg_at_10": 0.7299
+        },
+        "multi_doc": {
+          "n": 10,
+          "recall_at_5": 0.975,
+          "mrr_at_10": 0.95,
+          "ndcg_at_10": 0.9452
+        },
+        "single_fact": {
+          "n": 15,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        "temporal": {
+          "n": 10,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.85,
+          "ndcg_at_10": 0.8893
+        }
+      },
+      "cross_workspace_leaks": 0,
+      "latency_ms": {
+        "p50": 33.02,
+        "p95": 37.53
+      },
+      "queries": [
+        {
+          "id": "s01",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 35.83,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s02",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/김치찌개-레시피.md"
+          ],
+          "latency_ms": 36.33,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s03",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/습관-만들기-메모.md"
+          ],
+          "latency_ms": 35.91,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s04",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/home-network-notes.md"
+          ],
+          "latency_ms": 34.49,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s05",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 34.67,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s06",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 36.7,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s07",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 37.53,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s08",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 36.7,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s09",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 34.3,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s10",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 36.27,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s11",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "latency_ms": 36.84,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s12",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 36.93,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s13",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 32.77,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s14",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 34.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s15",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 32.54,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m01",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "latency_ms": 32.75,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m02",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 32.91,
+          "leaked_sources": [],
+          "recall_at_5": 0.75,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 0.961999147059583
+        },
+        {
+          "id": "m03",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 35.8,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m04",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/meditation-journal-template.md",
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/습관-만들기-메모.md"
+          ],
+          "latency_ms": 34.89,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 0.8772153153380493
+        },
+        {
+          "id": "m05",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 33.12,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 0.9197207891481876
+        },
+        {
+          "id": "m06",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 31.32,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m07",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 32.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m08",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 33.75,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m09",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/가계부-분류-규칙.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/python-learning-notes.md"
+          ],
+          "latency_ms": 32.91,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6934264036172708
+        },
+        {
+          "id": "m10",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/python-learning-notes.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/가계부-분류-규칙.md",
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 33.0,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t01",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 31.59,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t02",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 32.09,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "t03",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 34.25,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t04",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 31.05,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "t05",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 31.24,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t06",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 32.63,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t07",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 44.81,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t08",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 44.71,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t09",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 33.84,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t10",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 34.26,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "c01",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 32.32,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c02",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 32.03,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.2,
+          "ndcg_at_10": 0.38685280723454163
+        },
+        {
+          "id": "c03",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/김치찌개-레시피.md",
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 32.26,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c04",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "latency_ms": 37.32,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c05",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 32.07,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c06",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 32.96,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c07",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 33.04,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c08",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 32.86,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.16666666666666666,
+          "ndcg_at_10": 0.41183384043543503
+        },
+        {
+          "id": "c09",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/meditation-journal-template.md",
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/garden-log-tomatoes.md"
+          ],
+          "latency_ms": 31.31,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c10",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 31.81,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "ndcg_at_10": 0.5
+        },
+        {
+          "id": "a01",
+          "category": "abstain",
+          "split": "tune",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 31.62,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a02",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 31.57,
+          "leaked_sources": [],
+          "abstain_correct": false
+        },
+        {
+          "id": "a03",
+          "category": "abstain",
+          "split": "tune",
+          "status": "forbidden",
+          "ranked": [],
+          "latency_ms": 0.04,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a04",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "forbidden",
+          "ranked": [],
+          "latency_ms": 0.03,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a05",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 37.23,
+          "leaked_sources": [],
+          "abstain_correct": false
+        }
+      ]
+    },
+    "hybrid": {
+      "strategy": "hybrid_rrf_v1",
+      "model_id": "intfloat/multilingual-e5-base",
+      "min_similarity": 0.77,
+      "overall": {
+        "n": 50,
+        "recall_at_5": 0.95,
+        "mrr_at_10": 0.8267,
+        "ndcg_at_10": 0.866,
+        "abstain_accuracy": 0.6
+      },
+      "by_split": {
+        "holdout": {
+          "n": 25,
+          "recall_at_5": 0.9432,
+          "mrr_at_10": 0.8159,
+          "ndcg_at_10": 0.8615,
+          "abstain_accuracy": 0.3333
+        },
+        "tune": {
+          "n": 25,
+          "recall_at_5": 0.9565,
+          "mrr_at_10": 0.837,
+          "ndcg_at_10": 0.8703,
+          "abstain_accuracy": 1.0
+        }
+      },
+      "by_category": {
+        "abstain": {
+          "n": 5,
+          "abstain_accuracy": 0.6
+        },
+        "cross_lingual": {
+          "n": 10,
+          "recall_at_5": 0.8,
+          "mrr_at_10": 0.42,
+          "ndcg_at_10": 0.5422
+        },
+        "multi_doc": {
+          "n": 10,
+          "recall_at_5": 0.975,
+          "mrr_at_10": 0.95,
+          "ndcg_at_10": 0.9655
+        },
+        "single_fact": {
+          "n": 15,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        "temporal": {
+          "n": 10,
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.85,
+          "ndcg_at_10": 0.8893
+        }
+      },
+      "cross_workspace_leaks": 0,
+      "latency_ms": {
+        "p50": 32.32,
+        "p95": 36.46
+      },
+      "queries": [
+        {
+          "id": "s01",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/garden-log-tomatoes.md"
+          ],
+          "latency_ms": 32.5,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s02",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/김치찌개-레시피.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "latency_ms": 35.42,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s03",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 33.48,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s04",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/meditation-journal-template.md"
+          ],
+          "latency_ms": 31.1,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s05",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 30.13,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s06",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/reading-notes-deep-focus.md"
+          ],
+          "latency_ms": 31.17,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s07",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 32.29,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s08",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 31.77,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s09",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 32.01,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s10",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 31.12,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s11",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "latency_ms": 32.34,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s12",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 34.63,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s13",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 33.11,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s14",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 33.53,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "s15",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 33.63,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m01",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "latency_ms": 31.86,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m02",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 31.45,
+          "leaked_sources": [],
+          "recall_at_5": 0.75,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 0.961999147059583
+        },
+        {
+          "id": "m03",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 30.92,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m04",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/meditation-journal-template.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/습관-만들기-메모.md"
+          ],
+          "latency_ms": 31.58,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m05",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 33.08,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m06",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 33.46,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m07",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "latency_ms": 38.39,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m08",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 31.11,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "m09",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/가계부-분류-규칙.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/python-learning-notes.md"
+          ],
+          "latency_ms": 31.97,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6934264036172708
+        },
+        {
+          "id": "m10",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/python-learning-notes.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/가계부-분류-규칙.md",
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "latency_ms": 31.64,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t01",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 31.73,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t02",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 30.97,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "t03",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "latency_ms": 34.74,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t04",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 33.26,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t05",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 32.16,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "t06",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 31.37,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t07",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "latency_ms": 31.45,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t08",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "latency_ms": 36.46,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t09",
+          "category": "temporal",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 34.66,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "t10",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "latency_ms": 38.2,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "c01",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "latency_ms": 32.84,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c02",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 31.35,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.2,
+          "ndcg_at_10": 0.38685280723454163
+        },
+        {
+          "id": "c03",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/coffee-brewing-notes.md",
+            "fixture://personal/김치찌개-레시피.md"
+          ],
+          "latency_ms": 32.05,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "c04",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/제주-여행-계획.md",
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "latency_ms": 35.38,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 1.0,
+          "ndcg_at_10": 1.0
+        },
+        {
+          "id": "c05",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 32.9,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.5,
+          "ndcg_at_10": 0.6309297535714575
+        },
+        {
+          "id": "c06",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "latency_ms": 31.95,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.25,
+          "ndcg_at_10": 0.43067655807339306
+        },
+        {
+          "id": "c07",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "latency_ms": 32.88,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.0,
+          "ndcg_at_10": 0.0
+        },
+        {
+          "id": "c08",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/vendor-email-prompt-injection-sample.md",
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 33.05,
+          "leaked_sources": [],
+          "recall_at_5": 0.0,
+          "mrr_at_10": 0.16666666666666666,
+          "ndcg_at_10": 0.41183384043543503
+        },
+        {
+          "id": "c09",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "ok",
+          "ranked": [
+            "fixture://personal/reading-notes-deep-focus.md",
+            "fixture://personal/meditation-journal-template.md",
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/러닝-루틴.md",
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "latency_ms": 32.7,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.25,
+          "ndcg_at_10": 0.43067655807339306
+        },
+        {
+          "id": "c10",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "latency_ms": 35.36,
+          "leaked_sources": [],
+          "recall_at_5": 1.0,
+          "mrr_at_10": 0.3333333333333333,
+          "ndcg_at_10": 0.5
+        },
+        {
+          "id": "a01",
+          "category": "abstain",
+          "split": "tune",
+          "status": "no_results",
+          "ranked": [],
+          "latency_ms": 33.2,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a02",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/신규입사자-온보딩-체크리스트.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "latency_ms": 32.3,
+          "leaked_sources": [],
+          "abstain_correct": false
+        },
+        {
+          "id": "a03",
+          "category": "abstain",
+          "split": "tune",
+          "status": "forbidden",
+          "ranked": [],
+          "latency_ms": 0.05,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a04",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "forbidden",
+          "ranked": [],
+          "latency_ms": 0.04,
+          "leaked_sources": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a05",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "ok",
+          "ranked": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/competitor-analysis.md",
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/incident-postmortem-2026-09.md",
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "latency_ms": 32.54,
+          "leaked_sources": [],
+          "abstain_correct": false
+        }
+      ]
+    }
+  }
+}
