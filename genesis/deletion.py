@@ -3,8 +3,9 @@
 1. request_document_deletion: soft delete (deleted_at) + a `deletion_jobs` row, in
    one transaction. The document disappears from search immediately because the
    retriever requires deleted_at IS NULL.
-2. process_deletion_jobs: purges derived data (chunks + FTS entries, all stored
-   versions/content) and leaves a tombstone row with no title. Recorded counts go
+2. process_deletion_jobs: purges derived data (embeddings, retrieval snapshot rows,
+   chunks + FTS entries, all stored versions/content) and leaves a tombstone row
+   with no title. Recorded counts go
    into deletion_jobs.detail so the deletion is auditable.
 
 The user's original file on disk is never touched: GENESIS does not own it.
@@ -17,7 +18,7 @@ from psycopg.types.json import Jsonb
 from . import acl
 
 DOCUMENT_SCOPE = ["search_index", "chunks", "document_versions", "stored_content",
-                  "embeddings(none_in_v0.1)", "caches(none_in_v0.1)"]
+                  "chunk_embeddings", "retrieval_snapshots", "caches(none_in_v0.2)"]
 
 
 def request_document_deletion(conn: psycopg.Connection, principal: str, document_id: str) -> str:
@@ -61,6 +62,11 @@ def process_deletion_jobs(conn: psycopg.Connection, limit: int = 100) -> list[di
     for job in jobs:
         try:
             doc_id = job["resource_id"]
+            embeddings = conn.execute(
+                "DELETE FROM chunk_embeddings WHERE chunk_id IN"
+                " (SELECT id FROM chunks WHERE document_id = %s)", (doc_id,)).rowcount
+            snapshots = conn.execute(
+                "DELETE FROM retrieval_snapshots WHERE document_id = %s", (doc_id,)).rowcount
             chunks = conn.execute("DELETE FROM chunks WHERE document_id = %s", (doc_id,)).rowcount
             conn.execute(
                 "UPDATE documents SET current_version_id = NULL, title = NULL, language = NULL,"
@@ -71,6 +77,7 @@ def process_deletion_jobs(conn: psycopg.Connection, limit: int = 100) -> list[di
                 "DELETE FROM document_versions WHERE document_id = %s", (doc_id,)
             ).rowcount
             detail = {"chunks_deleted": chunks, "versions_deleted": versions,
+                      "embeddings_deleted": embeddings, "snapshot_rows_deleted": snapshots,
                       "original_file": "not_touched (owned by user)"}
             conn.execute(
                 "UPDATE deletion_jobs SET status = 'completed', completed_at = now(), detail = %s"

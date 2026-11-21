@@ -1,3 +1,3 @@
-"""PROJECT GENESIS Intelligence Engine — lexical baseline (W1–W3)."""
+"""PROJECT GENESIS Intelligence Engine — lexical, vector and hybrid retrieval (W1–W4)."""
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
