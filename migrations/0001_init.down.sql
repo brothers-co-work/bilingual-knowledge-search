@@ -1,0 +1,12 @@
+DROP TABLE IF EXISTS evaluations;
+DROP TABLE IF EXISTS retrieval_runs;
+DROP TABLE IF EXISTS deletion_jobs;
+DROP TABLE IF EXISTS import_logs;
+DROP TABLE IF EXISTS chunks;
+ALTER TABLE IF EXISTS documents DROP CONSTRAINT IF EXISTS documents_current_version_fk;
+DROP TABLE IF EXISTS document_versions;
+DROP TABLE IF EXISTS documents;
+DROP TABLE IF EXISTS sources;
+DROP TABLE IF EXISTS workspace_memberships;
+DROP TABLE IF EXISTS workspaces;
+DROP TABLE IF EXISTS principals;

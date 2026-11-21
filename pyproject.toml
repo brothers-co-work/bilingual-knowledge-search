@@ -1,0 +1,9 @@
+[project]
+name = "genesis-engine"
+version = "0.1.0"
+description = "PROJECT GENESIS Intelligence Engine — workspace-isolated lexical retrieval baseline"
+requires-python = ">=3.12"
+dependencies = ["psycopg>=3.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
