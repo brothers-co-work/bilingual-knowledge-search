@@ -12,9 +12,10 @@ import pytest
 from psycopg import sql
 
 from genesis import db, demo
+from genesis.embeddings import HashEmbedder
 
 TEST_SCHEMA = os.environ.get("GENESIS_TEST_SCHEMA", "genesis_test")
-TABLES = ["evaluations", "retrieval_runs", "deletion_jobs", "import_logs", "chunks",
+TABLES = ["evaluations", "retrieval_snapshots", "chunk_embeddings", "retrieval_runs", "deletion_jobs", "import_logs", "chunks",
           "document_versions", "documents", "sources", "workspace_memberships",
           "workspaces", "principals"]
 
@@ -53,5 +54,16 @@ def world(conn):
 
 @pytest.fixture
 def corpus(conn):
-    """Same world with all 25 fixtures imported."""
+    """Same world with all 25 fixtures imported (lexical only)."""
     return demo.seed(conn, import_fixtures=True)
+
+
+@pytest.fixture
+def hash_embedder():
+    return HashEmbedder()
+
+
+@pytest.fixture
+def vcorpus(conn, hash_embedder):
+    """All fixtures imported and embedded with the deterministic test embedder."""
+    return demo.seed(conn, import_fixtures=True, embedder=hash_embedder)
