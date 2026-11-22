@@ -1,0 +1,37 @@
+name: ci
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+          POSTGRES_DB: genesis_engine
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      GENESIS_DATABASE_URL: postgresql://postgres@localhost:5432/genesis_engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      # CI skips torch/sentence-transformers: tests use the deterministic HashEmbedder,
+      # and real-model tests are marked `model` and deselected.
+      - run: pip install "psycopg==3.3.9" "pytest==9.2.0"
+      - name: Enable pgvector (installed by the DB admin locally, too)
+        run: psql "$GENESIS_DATABASE_URL" -c "CREATE EXTENSION IF NOT EXISTS vector SCHEMA public"
+      - name: Migrations up/down/up
+        run: |
+          python -m genesis migrate
+          python -m genesis migrate --down
+          python -m genesis migrate
+      - name: Tests
+        run: pytest -v -m "not model"
