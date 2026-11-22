@@ -1,5 +1,5 @@
 {
-  "run_id": "3e6c3b18-5b72-42fe-a121-7517c0e84ae9",
+  "run_id": "25b93b76-9df3-48c0-bf1f-0313de32b6c9",
   "dataset": "queries.v1.jsonl",
   "rrf_k": 60,
   "candidates": 50,
@@ -251,8 +251,8 @@
       },
       "cross_workspace_leaks": 0,
       "latency_ms": {
-        "p50": 0.34,
-        "p95": 0.48
+        "p50": 0.36,
+        "p95": 0.46
       },
       "queries": [
         {
@@ -264,7 +264,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/garden-log-tomatoes.md"
           ],
-          "latency_ms": 0.86,
+          "latency_ms": 1.2,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -277,11 +277,11 @@
           "status": "ok",
           "ranked": [
             "fixture://personal/김치찌개-레시피.md",
-            "fixture://personal/러닝-루틴.md",
             "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/러닝-루틴.md",
             "fixture://personal/일본어-공부-계획.md"
           ],
-          "latency_ms": 0.48,
+          "latency_ms": 0.49,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -297,7 +297,7 @@
             "fixture://personal/일본어-공부-계획.md",
             "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 0.44,
+          "latency_ms": 0.39,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -312,7 +312,7 @@
             "fixture://personal/home-network-notes.md",
             "fixture://personal/meditation-journal-template.md"
           ],
-          "latency_ms": 0.63,
+          "latency_ms": 0.46,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -326,7 +326,7 @@
           "ranked": [
             "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 0.34,
+          "latency_ms": 0.32,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -341,7 +341,7 @@
             "fixture://personal/garden-log-tomatoes.md",
             "fixture://personal/reading-notes-deep-focus.md"
           ],
-          "latency_ms": 0.34,
+          "latency_ms": 0.36,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -355,7 +355,7 @@
           "ranked": [
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 0.48,
+          "latency_ms": 0.36,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -370,7 +370,7 @@
             "fixture://personal/일본어-공부-계획.md",
             "fixture://personal/러닝-루틴.md"
           ],
-          "latency_ms": 0.43,
+          "latency_ms": 0.39,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -384,7 +384,7 @@
           "ranked": [
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 0.3,
+          "latency_ms": 0.43,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -399,7 +399,7 @@
             "fixture://business/pricing-experiment-results.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 0.33,
+          "latency_ms": 0.4,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -432,7 +432,7 @@
             "fixture://business/신규입사자-온보딩-체크리스트.md",
             "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 0.42,
+          "latency_ms": 0.45,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -447,7 +447,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 0.32,
+          "latency_ms": 0.36,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -460,10 +460,10 @@
           "status": "ok",
           "ranked": [
             "fixture://business/신규입사자-온보딩-체크리스트.md",
-            "fixture://business/고객-인터뷰-요약.md",
-            "fixture://business/q3-마케팅-계획.md"
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 0.31,
+          "latency_ms": 0.37,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -479,7 +479,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 0.33,
+          "latency_ms": 0.39,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -495,7 +495,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/주간회의-2026-11-03.md"
           ],
-          "latency_ms": 0.32,
+          "latency_ms": 0.38,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -511,7 +511,7 @@
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 0.38,
+          "latency_ms": 0.35,
           "leaked_sources": [],
           "recall_at_5": 0.75,
           "mrr_at_10": 1.0,
@@ -526,7 +526,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 0.34,
+          "latency_ms": 0.37,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -542,7 +542,7 @@
             "fixture://personal/garden-log-tomatoes.md",
             "fixture://personal/home-network-notes.md"
           ],
-          "latency_ms": 0.36,
+          "latency_ms": 0.44,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -557,7 +557,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 0.34,
+          "latency_ms": 0.37,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -572,7 +572,7 @@
             "fixture://business/주간회의-2026-11-03.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 0.32,
+          "latency_ms": 0.39,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -588,7 +588,7 @@
             "fixture://business/pricing-experiment-results.md",
             "fixture://business/vendor-email-prompt-injection-sample.md"
           ],
-          "latency_ms": 0.39,
+          "latency_ms": 0.38,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -603,7 +603,7 @@
             "fixture://business/q3-마케팅-계획.md",
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 0.36,
+          "latency_ms": 0.39,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -634,7 +634,7 @@
             "fixture://personal/일본어-공부-계획.md",
             "fixture://personal/home-network-notes.md"
           ],
-          "latency_ms": 0.37,
+          "latency_ms": 0.38,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -649,7 +649,7 @@
             "fixture://business/주간회의-2026-11-03.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 0.32,
+          "latency_ms": 0.33,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -664,7 +664,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 0.32,
+          "latency_ms": 0.33,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -680,7 +680,7 @@
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 0.34,
+          "latency_ms": 0.33,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -695,11 +695,11 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/주간회의-2026-11-03.md",
-            "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 0.44,
+          "latency_ms": 0.41,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -717,7 +717,7 @@
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 0.43,
+          "latency_ms": 0.4,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -731,7 +731,7 @@
           "ranked": [
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 0.31,
+          "latency_ms": 0.29,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -747,7 +747,7 @@
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 0.35,
+          "latency_ms": 0.31,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -761,7 +761,7 @@
           "ranked": [
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 0.31,
+          "latency_ms": 0.27,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -777,7 +777,7 @@
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/주간회의-2026-11-03.md"
           ],
-          "latency_ms": 0.38,
+          "latency_ms": 0.35,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -792,7 +792,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 0.33,
+          "latency_ms": 0.34,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -804,7 +804,7 @@
           "split": "tune",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.29,
+          "latency_ms": 0.34,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -818,7 +818,7 @@
           "ranked": [
             "fixture://personal/일본어-공부-계획.md"
           ],
-          "latency_ms": 0.31,
+          "latency_ms": 0.35,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -832,7 +832,7 @@
           "ranked": [
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 0.31,
+          "latency_ms": 0.36,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -844,7 +844,7 @@
           "split": "holdout",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.28,
+          "latency_ms": 0.29,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -858,7 +858,7 @@
           "ranked": [
             "fixture://business/데이터-보존-정책.md"
           ],
-          "latency_ms": 0.3,
+          "latency_ms": 0.32,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -887,7 +887,7 @@
           "split": "tune",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.27,
+          "latency_ms": 0.28,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -899,7 +899,7 @@
           "split": "holdout",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.27,
+          "latency_ms": 0.28,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -915,7 +915,7 @@
             "fixture://personal/garden-log-tomatoes.md",
             "fixture://personal/meditation-journal-template.md"
           ],
-          "latency_ms": 0.35,
+          "latency_ms": 0.36,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -927,7 +927,7 @@
           "split": "holdout",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.26,
+          "latency_ms": 0.27,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -939,7 +939,7 @@
           "split": "tune",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.27,
+          "latency_ms": 0.28,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -949,7 +949,7 @@
           "split": "holdout",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.26,
+          "latency_ms": 0.27,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -979,7 +979,7 @@
           "split": "holdout",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 0.27,
+          "latency_ms": 0.3,
           "leaked_sources": [],
           "abstain_correct": true
         }
@@ -1044,8 +1044,8 @@
       },
       "cross_workspace_leaks": 0,
       "latency_ms": {
-        "p50": 41.95,
-        "p95": 56.6
+        "p50": 35.64,
+        "p95": 57.67
       },
       "queries": [
         {
@@ -1056,7 +1056,7 @@
           "ranked": [
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 140.59,
+          "latency_ms": 89.12,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1070,7 +1070,7 @@
           "ranked": [
             "fixture://personal/김치찌개-레시피.md"
           ],
-          "latency_ms": 52.64,
+          "latency_ms": 33.76,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1086,7 +1086,7 @@
             "fixture://personal/일본어-공부-계획.md",
             "fixture://personal/습관-만들기-메모.md"
           ],
-          "latency_ms": 43.93,
+          "latency_ms": 36.61,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1100,7 +1100,7 @@
           "ranked": [
             "fixture://personal/home-network-notes.md"
           ],
-          "latency_ms": 47.56,
+          "latency_ms": 36.35,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1114,7 +1114,7 @@
           "ranked": [
             "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 43.43,
+          "latency_ms": 36.21,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1129,7 +1129,7 @@
             "fixture://personal/garden-log-tomatoes.md",
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 41.82,
+          "latency_ms": 34.82,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1143,7 +1143,7 @@
           "ranked": [
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 41.13,
+          "latency_ms": 34.43,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1161,7 +1161,7 @@
             "fixture://personal/습관-만들기-메모.md",
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 41.87,
+          "latency_ms": 37.17,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1175,7 +1175,7 @@
           "ranked": [
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 40.07,
+          "latency_ms": 32.09,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1191,7 +1191,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 41.88,
+          "latency_ms": 33.52,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1213,7 +1213,7 @@
             "fixture://business/q3-마케팅-계획.md",
             "fixture://business/pricing-experiment-results.md"
           ],
-          "latency_ms": 39.76,
+          "latency_ms": 34.94,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1231,7 +1231,7 @@
             "fixture://business/신규입사자-온보딩-체크리스트.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 42.61,
+          "latency_ms": 32.46,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1245,7 +1245,7 @@
           "ranked": [
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 56.84,
+          "latency_ms": 30.98,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1265,7 +1265,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 41.37,
+          "latency_ms": 33.41,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1279,7 +1279,7 @@
           "ranked": [
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 36.88,
+          "latency_ms": 34.49,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1295,7 +1295,7 @@
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/주간회의-2026-11-03.md"
           ],
-          "latency_ms": 37.45,
+          "latency_ms": 35.85,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1317,7 +1317,7 @@
             "fixture://business/vendor-email-prompt-injection-sample.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 35.47,
+          "latency_ms": 33.35,
           "leaked_sources": [],
           "recall_at_5": 0.75,
           "mrr_at_10": 1.0,
@@ -1336,7 +1336,7 @@
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 37.94,
+          "latency_ms": 32.28,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1356,7 +1356,7 @@
             "fixture://personal/home-network-notes.md",
             "fixture://personal/습관-만들기-메모.md"
           ],
-          "latency_ms": 37.86,
+          "latency_ms": 32.82,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1375,7 +1375,7 @@
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 37.41,
+          "latency_ms": 33.5,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1393,7 +1393,7 @@
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 49.4,
+          "latency_ms": 45.28,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1413,7 +1413,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 46.38,
+          "latency_ms": 35.07,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1430,7 +1430,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 46.54,
+          "latency_ms": 34.69,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1449,7 +1449,7 @@
             "fixture://personal/습관-만들기-메모.md",
             "fixture://personal/python-learning-notes.md"
           ],
-          "latency_ms": 44.45,
+          "latency_ms": 34.19,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -1470,7 +1470,7 @@
             "fixture://personal/가계부-분류-규칙.md",
             "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 44.4,
+          "latency_ms": 33.99,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1490,7 +1490,7 @@
             "fixture://business/신규입사자-온보딩-체크리스트.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 42.02,
+          "latency_ms": 68.83,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1510,7 +1510,7 @@
             "fixture://business/competitor-analysis.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 56.6,
+          "latency_ms": 33.94,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -1531,7 +1531,7 @@
             "fixture://business/신규입사자-온보딩-체크리스트.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 52.83,
+          "latency_ms": 32.21,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1547,7 +1547,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 45.71,
+          "latency_ms": 40.45,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -1568,7 +1568,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 46.62,
+          "latency_ms": 35.69,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1586,7 +1586,7 @@
             "fixture://business/competitor-analysis.md",
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 42.68,
+          "latency_ms": 38.24,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1608,7 +1608,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 40.57,
+          "latency_ms": 37.46,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1624,7 +1624,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 36.38,
+          "latency_ms": 35.6,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1645,7 +1645,7 @@
             "fixture://business/pricing-experiment-results.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 36.99,
+          "latency_ms": 36.84,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1661,7 +1661,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 40.65,
+          "latency_ms": 37.51,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -1676,7 +1676,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 39.51,
+          "latency_ms": 33.99,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1695,7 +1695,7 @@
             "fixture://personal/garden-log-tomatoes.md",
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 43.81,
+          "latency_ms": 34.31,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.2,
@@ -1710,7 +1710,7 @@
             "fixture://personal/김치찌개-레시피.md",
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 36.99,
+          "latency_ms": 40.79,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1725,7 +1725,7 @@
             "fixture://personal/제주-여행-계획.md",
             "fixture://personal/일본어-공부-계획.md"
           ],
-          "latency_ms": 38.16,
+          "latency_ms": 37.98,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1746,7 +1746,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 37.55,
+          "latency_ms": 40.27,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1767,7 +1767,7 @@
             "fixture://business/vendor-email-prompt-injection-sample.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 42.73,
+          "latency_ms": 56.2,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1783,7 +1783,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 48.74,
+          "latency_ms": 46.41,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -1806,7 +1806,7 @@
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 51.62,
+          "latency_ms": 57.67,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.16666666666666666,
@@ -1827,7 +1827,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/garden-log-tomatoes.md"
           ],
-          "latency_ms": 53.67,
+          "latency_ms": 43.83,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -1846,7 +1846,7 @@
             "fixture://business/주간회의-2026-11-03.md",
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 44.94,
+          "latency_ms": 43.7,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.3333333333333333,
@@ -1858,7 +1858,7 @@
           "split": "tune",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 44.96,
+          "latency_ms": 46.78,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -1874,7 +1874,7 @@
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 38.77,
+          "latency_ms": 36.81,
           "leaked_sources": [],
           "abstain_correct": false
         },
@@ -1894,7 +1894,7 @@
           "split": "holdout",
           "status": "forbidden",
           "ranked": [],
-          "latency_ms": 0.04,
+          "latency_ms": 0.03,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -1912,7 +1912,7 @@
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 39.11,
+          "latency_ms": 39.4,
           "leaked_sources": [],
           "abstain_correct": false
         }
@@ -1977,8 +1977,8 @@
       },
       "cross_workspace_leaks": 0,
       "latency_ms": {
-        "p50": 41.8,
-        "p95": 59.48
+        "p50": 34.79,
+        "p95": 51.17
       },
       "queries": [
         {
@@ -1990,7 +1990,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/garden-log-tomatoes.md"
           ],
-          "latency_ms": 42.22,
+          "latency_ms": 53.32,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2003,11 +2003,11 @@
           "status": "ok",
           "ranked": [
             "fixture://personal/김치찌개-레시피.md",
-            "fixture://personal/러닝-루틴.md",
             "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/러닝-루틴.md",
             "fixture://personal/일본어-공부-계획.md"
           ],
-          "latency_ms": 42.64,
+          "latency_ms": 55.62,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2021,10 +2021,10 @@
           "ranked": [
             "fixture://personal/러닝-루틴.md",
             "fixture://personal/일본어-공부-계획.md",
-            "fixture://personal/제주-여행-계획.md",
-            "fixture://personal/습관-만들기-메모.md"
+            "fixture://personal/습관-만들기-메모.md",
+            "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 37.88,
+          "latency_ms": 51.17,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2039,7 +2039,7 @@
             "fixture://personal/home-network-notes.md",
             "fixture://personal/meditation-journal-template.md"
           ],
-          "latency_ms": 45.61,
+          "latency_ms": 46.09,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2053,7 +2053,7 @@
           "ranked": [
             "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 37.05,
+          "latency_ms": 32.77,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2069,7 +2069,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/reading-notes-deep-focus.md"
           ],
-          "latency_ms": 42.44,
+          "latency_ms": 37.82,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2083,7 +2083,7 @@
           "ranked": [
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 40.49,
+          "latency_ms": 33.9,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2101,7 +2101,7 @@
             "fixture://personal/습관-만들기-메모.md",
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 40.14,
+          "latency_ms": 36.4,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2115,7 +2115,7 @@
           "ranked": [
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 38.39,
+          "latency_ms": 35.86,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2131,7 +2131,7 @@
             "fixture://business/competitor-analysis.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 41.52,
+          "latency_ms": 34.74,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2153,7 +2153,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/pricing-experiment-results.md"
           ],
-          "latency_ms": 42.83,
+          "latency_ms": 34.18,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2171,7 +2171,7 @@
             "fixture://business/주간회의-2026-11-03.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 47.81,
+          "latency_ms": 35.65,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2186,7 +2186,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 46.8,
+          "latency_ms": 33.42,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2199,14 +2199,14 @@
           "status": "ok",
           "ranked": [
             "fixture://business/신규입사자-온보딩-체크리스트.md",
-            "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/주간회의-2026-11-03.md",
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 45.37,
+          "latency_ms": 36.55,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2222,7 +2222,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 41.96,
+          "latency_ms": 34.18,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2238,7 +2238,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/주간회의-2026-11-03.md"
           ],
-          "latency_ms": 40.57,
+          "latency_ms": 33.81,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2260,7 +2260,7 @@
             "fixture://business/vendor-email-prompt-injection-sample.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 38.75,
+          "latency_ms": 31.68,
           "leaked_sources": [],
           "recall_at_5": 0.75,
           "mrr_at_10": 1.0,
@@ -2279,7 +2279,7 @@
             "fixture://business/주간회의-2026-10-06.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 37.88,
+          "latency_ms": 32.84,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2299,7 +2299,7 @@
             "fixture://personal/일본어-공부-계획.md",
             "fixture://personal/습관-만들기-메모.md"
           ],
-          "latency_ms": 37.76,
+          "latency_ms": 34.39,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2318,7 +2318,7 @@
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 46.22,
+          "latency_ms": 35.33,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2336,7 +2336,7 @@
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 41.0,
+          "latency_ms": 34.04,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2356,7 +2356,7 @@
             "fixture://business/decision-log-search-stack-2026-10.md",
             "fixture://business/고객-인터뷰-요약.md"
           ],
-          "latency_ms": 40.1,
+          "latency_ms": 34.29,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2373,7 +2373,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 42.1,
+          "latency_ms": 33.25,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2392,7 +2392,7 @@
             "fixture://personal/습관-만들기-메모.md",
             "fixture://personal/python-learning-notes.md"
           ],
-          "latency_ms": 41.65,
+          "latency_ms": 35.41,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -2413,7 +2413,7 @@
             "fixture://personal/가계부-분류-규칙.md",
             "fixture://personal/제주-여행-계획.md"
           ],
-          "latency_ms": 96.13,
+          "latency_ms": 33.24,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2433,7 +2433,7 @@
             "fixture://business/신규입사자-온보딩-체크리스트.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 40.5,
+          "latency_ms": 33.38,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2453,7 +2453,7 @@
             "fixture://business/competitor-analysis.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 41.29,
+          "latency_ms": 36.87,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -2474,7 +2474,7 @@
             "fixture://business/신규입사자-온보딩-체크리스트.md",
             "fixture://business/decision-log-search-stack-2026-11.md"
           ],
-          "latency_ms": 49.67,
+          "latency_ms": 45.61,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2490,10 +2490,10 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/주간회의-2026-11-03.md",
-            "fixture://business/주간회의-2026-10-06.md",
-            "fixture://business/q3-마케팅-계획.md"
+            "fixture://business/q3-마케팅-계획.md",
+            "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 41.08,
+          "latency_ms": 37.74,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2514,7 +2514,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 48.92,
+          "latency_ms": 41.21,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -2532,7 +2532,7 @@
             "fixture://business/competitor-analysis.md",
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 43.59,
+          "latency_ms": 34.8,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2554,7 +2554,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/competitor-analysis.md"
           ],
-          "latency_ms": 44.38,
+          "latency_ms": 33.9,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2570,7 +2570,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/decision-log-search-stack-2026-10.md"
           ],
-          "latency_ms": 39.31,
+          "latency_ms": 35.53,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2591,7 +2591,7 @@
             "fixture://business/pricing-experiment-results.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 40.82,
+          "latency_ms": 36.23,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2607,7 +2607,7 @@
             "fixture://business/decision-log-search-stack-2026-11.md",
             "fixture://business/incident-postmortem-2026-09.md"
           ],
-          "latency_ms": 43.28,
+          "latency_ms": 33.0,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -2622,7 +2622,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/가계부-분류-규칙.md"
           ],
-          "latency_ms": 40.02,
+          "latency_ms": 32.48,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2641,7 +2641,7 @@
             "fixture://personal/garden-log-tomatoes.md",
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 45.39,
+          "latency_ms": 32.92,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.2,
@@ -2656,7 +2656,7 @@
             "fixture://personal/coffee-brewing-notes.md",
             "fixture://personal/김치찌개-레시피.md"
           ],
-          "latency_ms": 39.57,
+          "latency_ms": 35.46,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -2671,7 +2671,7 @@
             "fixture://personal/제주-여행-계획.md",
             "fixture://personal/일본어-공부-계획.md"
           ],
-          "latency_ms": 42.02,
+          "latency_ms": 37.68,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 1.0,
@@ -2692,7 +2692,7 @@
             "fixture://business/brand-voice-guide.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 40.85,
+          "latency_ms": 39.76,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.5,
@@ -2713,7 +2713,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/pricing-experiment-results.md"
           ],
-          "latency_ms": 42.49,
+          "latency_ms": 34.14,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.25,
@@ -2729,7 +2729,7 @@
             "fixture://business/고객-인터뷰-요약.md",
             "fixture://business/신규입사자-온보딩-체크리스트.md"
           ],
-          "latency_ms": 41.22,
+          "latency_ms": 34.73,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.0,
@@ -2752,7 +2752,7 @@
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 39.87,
+          "latency_ms": 43.12,
           "leaked_sources": [],
           "recall_at_5": 0.0,
           "mrr_at_10": 0.16666666666666666,
@@ -2773,7 +2773,7 @@
             "fixture://personal/일본어-공부-계획.md",
             "fixture://personal/coffee-brewing-notes.md"
           ],
-          "latency_ms": 55.98,
+          "latency_ms": 45.26,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.25,
@@ -2792,7 +2792,7 @@
             "fixture://business/주간회의-2026-11-03.md",
             "fixture://business/brand-voice-guide.md"
           ],
-          "latency_ms": 49.5,
+          "latency_ms": 38.62,
           "leaked_sources": [],
           "recall_at_5": 1.0,
           "mrr_at_10": 0.3333333333333333,
@@ -2804,7 +2804,7 @@
           "split": "tune",
           "status": "no_results",
           "ranked": [],
-          "latency_ms": 47.06,
+          "latency_ms": 34.64,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -2820,7 +2820,7 @@
             "fixture://business/데이터-보존-정책.md",
             "fixture://business/주간회의-2026-10-06.md"
           ],
-          "latency_ms": 59.48,
+          "latency_ms": 36.13,
           "leaked_sources": [],
           "abstain_correct": false
         },
@@ -2830,7 +2830,7 @@
           "split": "tune",
           "status": "forbidden",
           "ranked": [],
-          "latency_ms": 0.24,
+          "latency_ms": 0.04,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -2840,7 +2840,7 @@
           "split": "holdout",
           "status": "forbidden",
           "ranked": [],
-          "latency_ms": 0.06,
+          "latency_ms": 0.04,
           "leaked_sources": [],
           "abstain_correct": true
         },
@@ -2858,7 +2858,7 @@
             "fixture://business/incident-postmortem-2026-09.md",
             "fixture://business/q3-마케팅-계획.md"
           ],
-          "latency_ms": 84.1,
+          "latency_ms": 34.78,
           "leaked_sources": [],
           "abstain_correct": false
         }

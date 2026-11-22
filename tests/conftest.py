@@ -15,7 +15,7 @@ from genesis import db, demo
 from genesis.embeddings import HashEmbedder
 
 TEST_SCHEMA = os.environ.get("GENESIS_TEST_SCHEMA", "genesis_test")
-TABLES = ["answer_citations", "answer_runs", "evaluations", "retrieval_snapshots", "chunk_embeddings", "retrieval_runs", "deletion_jobs", "import_logs", "chunks",
+TABLES = ["memory_sources", "memory_versions", "memory_items", "answer_citations", "answer_runs", "evaluations", "retrieval_snapshots", "chunk_embeddings", "retrieval_runs", "deletion_jobs", "import_logs", "chunks",
           "document_versions", "documents", "sources", "workspace_memberships",
           "workspaces", "principals"]
 

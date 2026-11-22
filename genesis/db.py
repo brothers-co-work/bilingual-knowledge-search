@@ -36,6 +36,17 @@ def connect(schema: str | None = None, url: str | None = None) -> psycopg.Connec
     return conn
 
 
+def truncate_all(conn: psycopg.Connection) -> None:
+    """Empty every table of the connection's current schema (tests / eval resets only)."""
+    tables = [r["table_name"] for r in conn.execute(
+        "SELECT table_name FROM information_schema.tables WHERE table_schema = current_schema()"
+        " AND table_type = 'BASE TABLE' AND table_name <> 'schema_migrations'")]
+    if tables:
+        conn.execute(sql.SQL("TRUNCATE {} RESTART IDENTITY CASCADE").format(
+            sql.SQL(", ").join(sql.Identifier(t) for t in tables)))
+    conn.commit()
+
+
 def _migration_files(direction: str) -> list[tuple[str, Path]]:
     files = sorted(MIGRATIONS_DIR.glob(f"*.{direction}.sql"))
     return [(f.name.split(".")[0], f) for f in files]

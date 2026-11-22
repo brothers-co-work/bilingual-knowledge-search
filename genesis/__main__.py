@@ -12,7 +12,7 @@ from pathlib import Path
 
 from psycopg import sql
 
-from . import acl, answer, answer_eval, db, deletion, demo, embeddings, evaluate, importer, search
+from . import acl, answer, answer_eval, memory_eval, db, deletion, demo, embeddings, evaluate, importer, search
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -107,6 +107,9 @@ def main(argv: list[str] | None = None) -> int:
         amd = answer_eval.to_markdown(arep)
         (args.out / "answer-eval.md").write_text(amd, encoding="utf-8")
         print(amd.split("## Per-query outcome")[0])
+        mrep = memory_eval.run(conn)
+        (args.out / "memory-eval.md").write_text(memory_eval.to_markdown(mrep), encoding="utf-8")
+        print(f"memory eval: {mrep['passed']}/{mrep['n']} passed, violations {mrep['violations']}")
         return 0
 
     conn = db.connect(args.schema)
