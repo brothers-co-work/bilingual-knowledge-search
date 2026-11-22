@@ -142,6 +142,7 @@ def test_rrf_fuse_rewards_agreement():
     assert fused[0].score == pytest.approx(1 / 61 + 1 / 62)
 
 
+@pytest.mark.model
 @pytest.mark.skipif(not embeddings.model_available(), reason="e5 model not downloaded")
 def test_real_model_bridges_korean_query_to_english_note(conn, world):
     emb = embeddings.default_embedder()

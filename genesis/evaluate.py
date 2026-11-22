@@ -28,7 +28,7 @@ class CachedEmbedder:
     """Wraps an embedder so a grid search embeds each query once."""
 
     def __init__(self, inner):
-        self.inner, self._cache = inner, {}
+        self.inner, self._cache, self._pcache = inner, {}, {}
         self.model_id, self.model_version = inner.model_id, inner.model_version
 
     def embed_query(self, text):
@@ -37,7 +37,10 @@ class CachedEmbedder:
         return self._cache[text]
 
     def embed_passages(self, texts):
-        return self.inner.embed_passages(texts)
+        missing = [t for t in dict.fromkeys(texts) if t not in self._pcache]
+        if missing:
+            self._pcache.update(zip(missing, self.inner.embed_passages(missing)))
+        return [self._pcache[t] for t in texts]
 
 
 def load_dataset(path: Path = DEFAULT_DATASET) -> list[dict]:

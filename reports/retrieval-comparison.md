@@ -1,6 +1,6 @@
 # Retrieval comparison — lexical vs vector vs hybrid
 
-Dataset `queries.v1.jsonl` (50 queries, fixed tune/holdout split), run `847fcf56-7ab4-4bf9-a69b-425f07d98e3c`. Document-level relevance. Hybrid = RRF(k=60) over the top 50 lexical and top 50 vector chunks.
+Dataset `queries.v1.jsonl` (50 queries, fixed tune/holdout split), run `3e6c3b18-5b72-42fe-a121-7517c0e84ae9`. Document-level relevance. Hybrid = RRF(k=60) over the top 50 lexical and top 50 vector chunks.
 
 - `vector` min_similarity tuned on **tune** split only → `0.77`
 - `hybrid` min_similarity tuned on **tune** split only → `0.77`
@@ -17,15 +17,15 @@ Dataset `queries.v1.jsonl` (50 queries, fixed tune/holdout split), run `847fcf56
 
 | strategy | split | Recall@5 | MRR@10 | NDCG@10 | abstain acc. | leaks | p50 ms | p95 ms |
 |---|---|---|---|---|---|---|---|---|
-| lexical_pg_fts_v1 | holdout | 0.761 | 0.750 | 0.748 | 1.000 | 0 | 0.3 | 0.43 |
-| lexical_pg_fts_v1 | tune | 0.761 | 0.739 | 0.740 | 1.000 | 0 | 0.3 | 0.43 |
-| lexical_pg_fts_v1 | all | 0.761 | 0.744 | 0.744 | 1.000 | 0 | 0.3 | 0.43 |
-| vector_cosine_v1 | holdout | 0.943 | 0.827 | 0.865 | 0.333 | 0 | 33.02 | 37.53 |
-| vector_cosine_v1 | tune | 0.957 | 0.935 | 0.940 | 1.000 | 0 | 33.02 | 37.53 |
-| vector_cosine_v1 | all | 0.950 | 0.882 | 0.903 | 0.600 | 0 | 33.02 | 37.53 |
-| hybrid_rrf_v1 | holdout | 0.943 | 0.816 | 0.862 | 0.333 | 0 | 32.32 | 36.46 |
-| hybrid_rrf_v1 | tune | 0.957 | 0.837 | 0.870 | 1.000 | 0 | 32.32 | 36.46 |
-| hybrid_rrf_v1 | all | 0.950 | 0.827 | 0.866 | 0.600 | 0 | 32.32 | 36.46 |
+| lexical_pg_fts_v1 | holdout | 0.761 | 0.750 | 0.748 | 1.000 | 0 | 0.34 | 0.48 |
+| lexical_pg_fts_v1 | tune | 0.761 | 0.739 | 0.740 | 1.000 | 0 | 0.34 | 0.48 |
+| lexical_pg_fts_v1 | all | 0.761 | 0.744 | 0.744 | 1.000 | 0 | 0.34 | 0.48 |
+| vector_cosine_v1 | holdout | 0.943 | 0.827 | 0.865 | 0.333 | 0 | 41.95 | 56.6 |
+| vector_cosine_v1 | tune | 0.957 | 0.935 | 0.940 | 1.000 | 0 | 41.95 | 56.6 |
+| vector_cosine_v1 | all | 0.950 | 0.882 | 0.903 | 0.600 | 0 | 41.95 | 56.6 |
+| hybrid_rrf_v1 | holdout | 0.943 | 0.816 | 0.862 | 0.333 | 0 | 41.8 | 59.48 |
+| hybrid_rrf_v1 | tune | 0.957 | 0.837 | 0.870 | 1.000 | 0 | 41.8 | 59.48 |
+| hybrid_rrf_v1 | all | 0.950 | 0.827 | 0.866 | 0.600 | 0 | 41.8 | 59.48 |
 
 ## Recall@5 by category (all queries; abstain column = abstain accuracy)
 

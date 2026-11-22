@@ -8,14 +8,14 @@ SCRATCH = "genesis_test_migrations"
 def test_migration_down_then_up_round_trips():
     conn = db.connect(SCRATCH)
     try:
-        assert db.migrate(conn) == ["0001_init", "0002_chunk_embeddings"]
+        assert db.migrate(conn) == ["0001_init", "0002_chunk_embeddings", "0003_answers"]
         assert db.migrate(conn) == []  # idempotent
-        assert db.migrate(conn, "down") == ["0002_chunk_embeddings", "0001_init"]
+        assert db.migrate(conn, "down") == ["0003_answers", "0002_chunk_embeddings", "0001_init"]
         tables = conn.execute("SELECT count(*) AS n FROM information_schema.tables"
                               " WHERE table_schema = %s AND table_name <> 'schema_migrations'",
                               (SCRATCH,)).fetchone()["n"]
         assert tables == 0
-        assert db.migrate(conn) == ["0001_init", "0002_chunk_embeddings"]
+        assert db.migrate(conn) == ["0001_init", "0002_chunk_embeddings", "0003_answers"]
     finally:
         conn.rollback()
         conn.execute(sql.SQL("DROP SCHEMA IF EXISTS {} CASCADE").format(sql.Identifier(SCRATCH)))

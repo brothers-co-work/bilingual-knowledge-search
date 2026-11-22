@@ -12,7 +12,7 @@ from pathlib import Path
 
 from psycopg import sql
 
-from . import acl, db, deletion, demo, embeddings, evaluate, importer, search
+from . import acl, answer, answer_eval, db, deletion, demo, embeddings, evaluate, importer, search
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -60,6 +60,12 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("-k", type=int, default=5)
     s.add_argument("query")
 
+    a = sub.add_parser("answer", help="grounded answer with citations, or an explicit abstain")
+    a.add_argument("--as", dest="who", required=True)
+    a.add_argument("--workspace", required=True)
+    a.add_argument("--json", action="store_true", help="print the plan §5 answer schema")
+    a.add_argument("question")
+
     d = sub.add_parser("delete", help="request deletion of a document (soft delete + job)")
     d.add_argument("--as", dest="who", required=True)
     d.add_argument("document_id")
@@ -95,6 +101,12 @@ def main(argv: list[str] | None = None) -> int:
         md = evaluate.to_markdown(report)
         (args.out / "retrieval-comparison.md").write_text(md, encoding="utf-8")
         print(md)
+        arep = answer_eval.compare(conn, emb, args.dataset)
+        (args.out / "answer-eval.json").write_text(
+            json.dumps(arep, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+        amd = answer_eval.to_markdown(arep)
+        (args.out / "answer-eval.md").write_text(amd, encoding="utf-8")
+        print(amd.split("## Per-query outcome")[0])
         return 0
 
     conn = db.connect(args.schema)
@@ -130,6 +142,19 @@ def main(argv: list[str] | None = None) -> int:
             ranks = f"lex#{h.lexical_rank or '-'} vec#{h.vector_rank or '-'}"
             print(f"{n}. [{h.score:.3f} {ranks}] {h.title} — {h.canonical_uri}#chunk{h.ordinal}"
                   f" ({h.char_start}-{h.char_end})\n   {snippet}")
+    elif args.cmd == "answer":
+        p, ws = _ids(conn, args.who, args.workspace)
+        res = answer.answer(conn, p, ws, args.question, embedder=_embedder_or_none())
+        if args.json:
+            print(json.dumps(res.to_dict(), ensure_ascii=False, indent=2))
+        elif res.status == "answered":
+            print(res.answer)
+            for i, c in enumerate(res.citations, 1):
+                print(f"  [{i}] {c.canonical_uri} chars {c.start}-{c.end} (version {c.document_version[:8]})")
+        else:
+            print(f"abstained: {res.abstain_reason}")
+        for lim in res.limitations:
+            print(f"  note: {lim}")
     elif args.cmd == "delete":
         p, _ = _ids(conn, args.who)
         print("deletion job:", deletion.request_document_deletion(conn, p, args.document_id))

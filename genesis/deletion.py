@@ -18,7 +18,7 @@ from psycopg.types.json import Jsonb
 from . import acl
 
 DOCUMENT_SCOPE = ["search_index", "chunks", "document_versions", "stored_content",
-                  "chunk_embeddings", "retrieval_snapshots", "caches(none_in_v0.2)"]
+                  "chunk_embeddings", "retrieval_snapshots", "answer_citations", "caches(none)"]
 
 
 def request_document_deletion(conn: psycopg.Connection, principal: str, document_id: str) -> str:
@@ -67,6 +67,8 @@ def process_deletion_jobs(conn: psycopg.Connection, limit: int = 100) -> list[di
                 " (SELECT id FROM chunks WHERE document_id = %s)", (doc_id,)).rowcount
             snapshots = conn.execute(
                 "DELETE FROM retrieval_snapshots WHERE document_id = %s", (doc_id,)).rowcount
+            citations = conn.execute(
+                "DELETE FROM answer_citations WHERE document_id = %s", (doc_id,)).rowcount
             chunks = conn.execute("DELETE FROM chunks WHERE document_id = %s", (doc_id,)).rowcount
             conn.execute(
                 "UPDATE documents SET current_version_id = NULL, title = NULL, language = NULL,"
@@ -78,6 +80,7 @@ def process_deletion_jobs(conn: psycopg.Connection, limit: int = 100) -> list[di
             ).rowcount
             detail = {"chunks_deleted": chunks, "versions_deleted": versions,
                       "embeddings_deleted": embeddings, "snapshot_rows_deleted": snapshots,
+                      "answer_citations_deleted": citations,
                       "original_file": "not_touched (owned by user)"}
             conn.execute(
                 "UPDATE deletion_jobs SET status = 'completed', completed_at = now(), detail = %s"

@@ -1,0 +1,2030 @@
+{
+  "dataset": "queries.v1.jsonl",
+  "model": "extractive-v1",
+  "retrieval": "hybrid",
+  "tuned_gate": {
+    "lex": 0.6,
+    "sim": 0.82,
+    "peak": 0.04
+  },
+  "tuning_trace": [
+    {
+      "lex": 0.6,
+      "sim": 0.86,
+      "peak": 0.05,
+      "objective": 0.6
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.86,
+      "peak": 0.04,
+      "objective": 0.6
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.86,
+      "peak": 0.03,
+      "objective": 0.6
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.86,
+      "peak": 0.02,
+      "objective": 0.6
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.86,
+      "peak": 0.0,
+      "objective": 0.6
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.84,
+      "peak": 0.05,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.84,
+      "peak": 0.04,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.84,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.84,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.84,
+      "peak": 0.0,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.82,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.82,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.82,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.82,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.82,
+      "peak": 0.0,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.8,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.8,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.8,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.8,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.6,
+      "sim": 0.8,
+      "peak": 0.0,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.86,
+      "peak": 0.05,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.86,
+      "peak": 0.04,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.86,
+      "peak": 0.03,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.86,
+      "peak": 0.02,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.86,
+      "peak": 0.0,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.84,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.84,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.84,
+      "peak": 0.03,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.84,
+      "peak": 0.02,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.84,
+      "peak": 0.0,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.82,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.82,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.82,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.82,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.82,
+      "peak": 0.0,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.8,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.8,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.8,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.8,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.5,
+      "sim": 0.8,
+      "peak": 0.0,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.86,
+      "peak": 0.05,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.86,
+      "peak": 0.04,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.86,
+      "peak": 0.03,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.86,
+      "peak": 0.02,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.86,
+      "peak": 0.0,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.84,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.84,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.84,
+      "peak": 0.03,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.84,
+      "peak": 0.02,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.84,
+      "peak": 0.0,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.82,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.82,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.82,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.82,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.82,
+      "peak": 0.0,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.8,
+      "peak": 0.05,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.8,
+      "peak": 0.04,
+      "objective": 0.76
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.8,
+      "peak": 0.03,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.8,
+      "peak": 0.02,
+      "objective": 0.72
+    },
+    {
+      "lex": 0.4,
+      "sim": 0.8,
+      "peak": 0.0,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.86,
+      "peak": 0.05,
+      "objective": 0.56
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.86,
+      "peak": 0.04,
+      "objective": 0.56
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.86,
+      "peak": 0.03,
+      "objective": 0.56
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.86,
+      "peak": 0.02,
+      "objective": 0.56
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.86,
+      "peak": 0.0,
+      "objective": 0.56
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.84,
+      "peak": 0.05,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.84,
+      "peak": 0.04,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.84,
+      "peak": 0.03,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.84,
+      "peak": 0.02,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.84,
+      "peak": 0.0,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.82,
+      "peak": 0.05,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.82,
+      "peak": 0.04,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.82,
+      "peak": 0.03,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.82,
+      "peak": 0.02,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.82,
+      "peak": 0.0,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.8,
+      "peak": 0.05,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.8,
+      "peak": 0.04,
+      "objective": 0.68
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.8,
+      "peak": 0.03,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.8,
+      "peak": 0.02,
+      "objective": 0.64
+    },
+    {
+      "lex": 0.3,
+      "sim": 0.8,
+      "peak": 0.0,
+      "objective": 0.64
+    }
+  ],
+  "variants": {
+    "no_gate (answer whenever retrieval returns)": {
+      "gate": {
+        "lex": 0.0,
+        "sim": 0.0,
+        "peak": -1.0
+      },
+      "overall": {
+        "n": 50,
+        "abstain_accuracy": 0.4,
+        "grounded_answer_rate": 0.5778,
+        "false_abstain_rate": 0.0,
+        "citation_precision": 0.7222,
+        "key_point_hit": 0.5426
+      },
+      "by_split": {
+        "holdout": {
+          "n": 25,
+          "abstain_accuracy": 0.3333,
+          "grounded_answer_rate": 0.5909,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.7273,
+          "key_point_hit": 0.5114
+        },
+        "tune": {
+          "n": 25,
+          "abstain_accuracy": 0.5,
+          "grounded_answer_rate": 0.5652,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.7174,
+          "key_point_hit": 0.5725
+        }
+      },
+      "by_category": {
+        "abstain": {
+          "n": 5,
+          "abstain_accuracy": 0.4,
+          "grounded_answer_rate": null,
+          "false_abstain_rate": null,
+          "citation_precision": null,
+          "key_point_hit": null
+        },
+        "cross_lingual": {
+          "n": 10,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 0.2,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.3,
+          "key_point_hit": 0.1
+        },
+        "multi_doc": {
+          "n": 10,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 0.9,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.95,
+          "key_point_hit": 0.4417
+        },
+        "single_fact": {
+          "n": 15,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 0.8,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.9,
+          "key_point_hit": 0.9333
+        },
+        "temporal": {
+          "n": 10,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 0.3,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.65,
+          "key_point_hit": 0.5
+        }
+      },
+      "queries": [
+        {
+          "id": "s01",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s02",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/김치찌개-레시피.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s03",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/러닝-루틴.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s04",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/home-network-notes.md",
+            "fixture://personal/meditation-journal-template.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s05",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "s06",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/garden-log-tomatoes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s07",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s08",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/러닝-루틴.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s09",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s10",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s11",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/데이터-보존-정책.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s12",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s13",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/brand-voice-guide.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s14",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s15",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/competitor-analysis.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "m01",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-10-06.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.6666666666666666
+        },
+        {
+          "id": "m02",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.25
+        },
+        {
+          "id": "m03",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m04",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/meditation-journal-template.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m05",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "m06",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "m07",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/competitor-analysis.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m08",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m09",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m10",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/python-learning-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t01",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t02",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t03",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t04",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t05",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t06",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t07",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t08",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t09",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t10",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c01",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "c02",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/일본어-공부-계획.md",
+            "fixture://personal/garden-log-tomatoes.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c03",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c04",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c05",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/데이터-보존-정책.md",
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c06",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c07",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c08",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/pricing-experiment-results.md",
+            "fixture://business/competitor-analysis.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c09",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/reading-notes-deep-focus.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c10",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "a01",
+          "category": "abstain",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/러닝-루틴.md"
+          ],
+          "abstain_correct": false
+        },
+        {
+          "id": "a02",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "abstain_correct": false
+        },
+        {
+          "id": "a03",
+          "category": "abstain",
+          "split": "tune",
+          "status": "abstained",
+          "reason": "forbidden",
+          "cited": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a04",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "forbidden",
+          "cited": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a05",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "abstain_correct": false
+        }
+      ]
+    },
+    "gated (lex≥0.6, or sim≥0.82 and peak≥0.04)": {
+      "gate": {
+        "lex": 0.6,
+        "sim": 0.82,
+        "peak": 0.04
+      },
+      "overall": {
+        "n": 50,
+        "abstain_accuracy": 1.0,
+        "grounded_answer_rate": 0.7111,
+        "false_abstain_rate": 0.1333,
+        "citation_precision": 0.8974,
+        "key_point_hit": 0.6303
+      },
+      "by_split": {
+        "holdout": {
+          "n": 25,
+          "abstain_accuracy": 1.0,
+          "grounded_answer_rate": 0.6818,
+          "false_abstain_rate": 0.1818,
+          "citation_precision": 0.9167,
+          "key_point_hit": 0.6528
+        },
+        "tune": {
+          "n": 25,
+          "abstain_accuracy": 1.0,
+          "grounded_answer_rate": 0.7391,
+          "false_abstain_rate": 0.087,
+          "citation_precision": 0.881,
+          "key_point_hit": 0.6111
+        }
+      },
+      "by_category": {
+        "abstain": {
+          "n": 5,
+          "abstain_accuracy": 1.0,
+          "grounded_answer_rate": null,
+          "false_abstain_rate": null,
+          "citation_precision": null,
+          "key_point_hit": null
+        },
+        "cross_lingual": {
+          "n": 10,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 0.4,
+          "false_abstain_rate": 0.6,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.75
+        },
+        "multi_doc": {
+          "n": 10,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 1.0,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.3583
+        },
+        "single_fact": {
+          "n": 15,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 1.0,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.9333
+        },
+        "temporal": {
+          "n": 10,
+          "abstain_accuracy": null,
+          "grounded_answer_rate": 0.3,
+          "false_abstain_rate": 0.0,
+          "citation_precision": 0.6,
+          "key_point_hit": 0.4
+        }
+      },
+      "queries": [
+        {
+          "id": "s01",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s02",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/김치찌개-레시피.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s03",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/러닝-루틴.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s04",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/home-network-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s05",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/제주-여행-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "s06",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/garden-log-tomatoes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s07",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/가계부-분류-규칙.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s08",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s09",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s10",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s11",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/데이터-보존-정책.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s12",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s13",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/brand-voice-guide.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s14",
+          "category": "single_fact",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/신규입사자-온보딩-체크리스트.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "s15",
+          "category": "single_fact",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/competitor-analysis.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "m01",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.3333333333333333
+        },
+        {
+          "id": "m02",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/고객-인터뷰-요약.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.25
+        },
+        {
+          "id": "m03",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m04",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/garden-log-tomatoes.md",
+            "fixture://personal/meditation-journal-template.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m05",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "m06",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "m07",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/competitor-analysis.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m08",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/q3-마케팅-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "m09",
+          "category": "multi_doc",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/일본어-공부-계획.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.5
+        },
+        {
+          "id": "m10",
+          "category": "multi_doc",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/python-learning-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t01",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t02",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t03",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/주간회의-2026-10-06.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t04",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-10.md",
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t05",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t06",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t07",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/주간회의-2026-11-03.md",
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "t08",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/incident-postmortem-2026-09.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t09",
+          "category": "temporal",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/고객-인터뷰-요약.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "t10",
+          "category": "temporal",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/decision-log-search-stack-2026-11.md",
+            "fixture://business/decision-log-search-stack-2026-10.md"
+          ],
+          "false_abstain": false,
+          "grounded": false,
+          "citation_precision": 0.5,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c01",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/coffee-brewing-notes.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "c02",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "false_abstain": true,
+          "grounded": false,
+          "citation_precision": null
+        },
+        {
+          "id": "c03",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "false_abstain": true,
+          "grounded": false,
+          "citation_precision": null
+        },
+        {
+          "id": "c04",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "false_abstain": true,
+          "grounded": false,
+          "citation_precision": null
+        },
+        {
+          "id": "c05",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/pricing-experiment-results.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 0.0
+        },
+        {
+          "id": "c06",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://business/데이터-보존-정책.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "c07",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "false_abstain": true,
+          "grounded": false,
+          "citation_precision": null
+        },
+        {
+          "id": "c08",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "false_abstain": true,
+          "grounded": false,
+          "citation_precision": null
+        },
+        {
+          "id": "c09",
+          "category": "cross_lingual",
+          "split": "tune",
+          "status": "answered",
+          "reason": null,
+          "cited": [
+            "fixture://personal/습관-만들기-메모.md"
+          ],
+          "false_abstain": false,
+          "grounded": true,
+          "citation_precision": 1.0,
+          "key_point_hit": 1.0
+        },
+        {
+          "id": "c10",
+          "category": "cross_lingual",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "false_abstain": true,
+          "grounded": false,
+          "citation_precision": null
+        },
+        {
+          "id": "a01",
+          "category": "abstain",
+          "split": "tune",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a02",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a03",
+          "category": "abstain",
+          "split": "tune",
+          "status": "abstained",
+          "reason": "forbidden",
+          "cited": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a04",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "forbidden",
+          "cited": [],
+          "abstain_correct": true
+        },
+        {
+          "id": "a05",
+          "category": "abstain",
+          "split": "holdout",
+          "status": "abstained",
+          "reason": "insufficient_evidence",
+          "cited": [],
+          "abstain_correct": true
+        }
+      ]
+    }
+  },
+  "verifier_stress": {
+    "corrupted_claims": 72,
+    "rejected": 72,
+    "catch_rate": 1.0,
+    "reasons": {
+      "unsupported_number": 18,
+      "quote_not_in_source": 18,
+      "chunk_not_in_evidence": 18,
+      "instruction_like_text": 18
+    }
+  }
+}
