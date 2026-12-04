@@ -106,7 +106,8 @@ def test_answer_log_has_no_text_and_deletion_purges_citations(conn, corpus):
     q = "What water temperature for pour-over coffee?"
     res = _ask(conn, corpus, "alice", PERSONAL_WS, q)
     run = conn.execute("SELECT * FROM answer_runs WHERE id = %s", (res.answer_run_id,)).fetchone()
-    assert "coffee" not in str(run.values()) and "93" not in str(run.values())
+    logged = str(run.values())  # ids and hashes are random, so look for the actual words
+    assert "coffee" not in logged and "93°C" not in logged and res.answer not in logged
     doc = res.claims[0].citation.document_id
     assert conn.execute("SELECT count(*) AS n FROM answer_citations WHERE document_id = %s",
                         (doc,)).fetchone()["n"] >= 1
